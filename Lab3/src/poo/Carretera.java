@@ -4,6 +4,7 @@
  */
 package poo;
 
+<<<<<<< HEAD
 
 import java.time.Year;
 import java.util.ArrayList;
@@ -91,3 +92,12 @@ public class Carretera {
         return sb.toString();
     }
 }
+=======
+/**
+ *
+ * @author carlo
+ */
+public class Carretera {
+    
+}
+>>>>>>> b327889ca3cc21bcc8dc5c5becf0bda6c04d0d0f

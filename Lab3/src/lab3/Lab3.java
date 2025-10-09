@@ -6,7 +6,10 @@ package lab3;
 
 import java.io.PrintStream;
 import java.nio.charset.StandardCharsets;
+<<<<<<< HEAD
 import poo.Carretera;
+=======
+>>>>>>> b327889ca3cc21bcc8dc5c5becf0bda6c04d0d0f
 import poo.Carro;
 import poo.Garaje;
 
@@ -29,6 +32,7 @@ public class Lab3 {
         System.out.println(c1.toString());
         
         Carro c2 = new Carro("Ford","Bronco", "Negro", 2024);
+<<<<<<< HEAD
         Carro c3 = new Carro("Honda","Civic", "Rojo", 2000);
         Carro c4 = new Carro("Nissan","Sentra", "Azul", 1995);
         Carro c5 = new Carro("Hyundai","Accent", "Blanco", 2018);
@@ -58,6 +62,14 @@ public class Lab3 {
         miGaraje.aparcarCarro(c1);
         miGaraje.aparcarCarro(c2);
         miGaraje.aparcarCarro(c3);
+=======
+        System.out.println(c2.toString());
+        
+        Garaje miGaraje = new Garaje(2);
+        miGaraje.aparcarCarro(c1);
+        miGaraje.aparcarCarro(c2);
+        miGaraje.aparcarCarro(c1);
+>>>>>>> b327889ca3cc21bcc8dc5c5becf0bda6c04d0d0f
     }
     
 }
